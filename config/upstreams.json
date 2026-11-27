@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "description": "经实测可用的开源社区书源、真人有声源、HttpTTS语音规则与净化规则上游清单",
+  "upstreams": [
+    {
+      "id": "xiu2_yuedu",
+      "name": "XIU2 精选书源（高质优先）",
+      "kind": "mixed",
+      "urls": [
+        "https://raw.githubusercontent.com/XIU2/Yuedu/master/shuyuan",
+        "https://jsd.onmicrosoft.cn/gh/XIU2/Yuedu/shuyuan",
+        "https://cdn.jsdmirror.com/gh/XIU2/Yuedu/shuyuan"
+      ]
+    },
+    {
+      "id": "yijiess_yuedu",
+      "name": "一介书生精选书源",
+      "kind": "mixed",
+      "urls": [
+        "https://gitee.com/YiJieSS/Yuedu/raw/master/bookSource.json"
+      ]
+    },
+    {
+      "id": "liufuyou_yck",
+      "name": "源仓库小说合集 (liufuyou/read)",
+      "kind": "mixed",
+      "urls": [
+        "https://raw.githubusercontent.com/liufuyou/read/main/sources/yck-novel.json",
+        "https://cdn.jsdmirror.com/gh/liufuyou/read@main/sources/yck-novel.json"
+      ]
+    },
+    {
+      "id": "aoaostar_3bb7",
+      "name": "aoaostar 综合与有声书源合集 A",
+      "kind": "mixed",
+      "urls": [
+        "https://raw.githubusercontent.com/aoaostar/legado/release/sources/3bb7b751.json",
+        "https://legado.aoaostar.com/sources/3bb7b751.json"
+      ]
+    },
+    {
+      "id": "aoaostar_b778",
+      "name": "aoaostar 综合与有声书源合集 B",
+      "kind": "mixed",
+      "urls": [
+        "https://raw.githubusercontent.com/aoaostar/legado/release/sources/b778fe6b.json",
+        "https://legado.aoaostar.com/sources/b778fe6b.json"
+      ]
+    },
+    {
+      "id": "aoaostar_e29e",
+      "name": "aoaostar 综合与有声书源合集 C",
+      "kind": "mixed",
+      "urls": [
+        "https://raw.githubusercontent.com/aoaostar/legado/release/sources/e29e19ee.json",
+        "https://legado.aoaostar.com/sources/e29e19ee.json"
+      ]
+    },
+    {
+      "id": "aoaostar_4dc4",
+      "name": "aoaostar 精选与有声源合集 D",
+      "kind": "mixed",
+      "urls": [
+        "https://raw.githubusercontent.com/aoaostar/legado/release/sources/4dc410d1.json",
+        "https://legado.aoaostar.com/sources/4dc410d1.json"
+      ]
+    }
+  ],
+  "httpTtsUpstreams": [
+    {
+      "id": "aoaostar_tts_sanwu",
+      "name": "三舞313听书TTS合集",
+      "urls": [
+        "https://raw.githubusercontent.com/aoaostar/legado/release/sources/19db2f5e.json",
+        "https://legado.aoaostar.com/sources/19db2f5e.json"
+      ]
+    },
+    {
+      "id": "aoaostar_tts_yuexia",
+      "name": "月下自酌/纵横不败听书TTS合集",
+      "urls": [
+        "https://raw.githubusercontent.com/aoaostar/legado/release/sources/856adf0e.json",
+        "https://legado.aoaostar.com/sources/856adf0e.json"
+      ]
+    },
+    {
+      "id": "aoaostar_tts_anxiang",
+      "name": "暗香听书TTS合集",
+      "urls": [
+        "https://raw.githubusercontent.com/aoaostar/legado/release/sources/a03fcd8c.json",
+        "https://legado.aoaostar.com/sources/a03fcd8c.json"
+      ]
+    }
+  ],
+  "replaceRuleUpstreams": [
+    {
+      "id": "aoaostar_wuyun_replace",
+      "name": "乌云净化规则",
+      "urls": [
+        "https://raw.githubusercontent.com/aoaostar/legado/release/sources/3f067eb2.json",
+        "https://legado.aoaostar.com/sources/3f067eb2.json"
+      ]
+    }
+  ]
+}

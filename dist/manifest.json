@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-27T05:45:07Z",
+  "files": {
+    "audioSources": {
+      "path": "dist/audio_sources.json",
+      "count": 38,
+      "sha256": "cf085230539579debd485f78754e7eb485bdabff528306435947ba6b915eec9c"
+    },
+    "novelSources": {
+      "path": "dist/novel_sources.json",
+      "count": 2312,
+      "sha256": "ca0cd8543cb7859f2d575b8e5f21c47a9fc3a3acca20ddd80b04534228bc6124"
+    },
+    "ttsRules": {
+      "path": "dist/tts_rules.json",
+      "sha256": "ce370104809a6b64384e53e5aabc2167a2451ff835f0c2181b306b8e786fbbad"
+    },
+    "familyPicks": {
+      "path": "dist/family_picks.json",
+      "sha256": "c9c1b7a2dedd278035c5defdc56724c4f0c1bdd757fe51c652facad6c4c18414"
+    }
+  },
+  "appUpdate": {
+    "latestVersionCode": 10000,
+    "latestVersionName": "1.0.0",
+    "downloadUrls": [],
+    "releaseNotes": "初始版本"
+  },
+  "upstreamStats": [
+    {
+      "id": "xiu2_yuedu",
+      "ok": true,
+      "url": "https://raw.githubusercontent.com/XIU2/Yuedu/master/shuyuan",
+      "rawCount": 22,
+      "accepted": 22
+    },
+    {
+      "id": "yijiess_yuedu",
+      "ok": true,
+      "url": "https://gitee.com/YiJieSS/Yuedu/raw/master/bookSource.json",
+      "rawCount": 30,
+      "accepted": 30
+    },
+    {
+      "id": "liufuyou_yck",
+      "ok": true,
+      "url": "https://raw.githubusercontent.com/liufuyou/read/main/sources/yck-novel.json",
+      "rawCount": 267,
+      "accepted": 243
+    },
+    {
+      "id": "aoaostar_3bb7",
+      "ok": true,
+      "url": "https://raw.githubusercontent.com/aoaostar/legado/release/sources/3bb7b751.json",
+      "rawCount": 2117,
+      "accepted": 1127
+    },
+    {
+      "id": "aoaostar_b778",
+      "ok": true,
+      "url": "https://raw.githubusercontent.com/aoaostar/legado/release/sources/b778fe6b.json",
+      "rawCount": 3907,
+      "accepted": 383
+    },
+    {
+      "id": "aoaostar_e29e",
+      "ok": true,
+      "url": "https://raw.githubusercontent.com/aoaostar/legado/release/sources/e29e19ee.json",
+      "rawCount": 939,
+      "accepted": 545
+    },
+    {
+      "id": "aoaostar_4dc4",
+      "ok": true,
+      "url": "https://raw.githubusercontent.com/aoaostar/legado/release/sources/4dc410d1.json",
+      "rawCount": 128,
+      "accepted": 0
+    }
+  ]
+}

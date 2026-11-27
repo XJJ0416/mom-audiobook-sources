@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "description": "云端可热更新的听书语音规则与小说听书净化正则",
+  "httpTts": [
+    {
+      "id": 2026112701,
+      "name": "微软Edge在线自然女声（晓晓）",
+      "url": "https://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4",
+      "contentType": "audio/mpeg",
+      "concurrentRate": "200",
+      "header": "{\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 Edg/130.0.0.0\"}"
+    }
+  ],
+  "replaceRules": [
+    {
+      "name": "听书净化-求票催更打赏话术",
+      "group": "听书净化",
+      "pattern": "(?m)^.*(求月票|求推荐票|求订阅|求打赏|求收藏|点个收藏|投个推荐|加入书架|作者有话说|本章完|未完待续|PS[：:]|ps[：:]).*$",
+      "replacement": "",
+      "isRegex": true,
+      "scopeTitle": false,
+      "scopeContent": true,
+      "isEnabled": true
+    },
+    {
+      "name": "听书净化-网址与群号水印",
+      "group": "听书净化",
+      "pattern": "(?:https?://)?(?:www\\.|m\\.)?[a-zA-Z0-9-]+\\.(?:com|cn|net|org|cc|la|me|top|vip|xyz)(?:/[^\\s]*)?",
+      "replacement": "",
+      "isRegex": true,
+      "scopeTitle": false,
+      "scopeContent": true,
+      "isEnabled": true
+    },
+    {
+      "name": "听书净化-多余特殊符号",
+      "group": "听书净化",
+      "pattern": "[★☆◆◇■□●○▲△▼▽※¤]+",
+      "replacement": "",
+      "isRegex": true,
+      "scopeTitle": false,
+      "scopeContent": true,
+      "isEnabled": true
+    }
+  ]
+}

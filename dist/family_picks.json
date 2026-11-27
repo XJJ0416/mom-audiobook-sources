@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-27",
+  "defaultCategories": {
+    "audio": [
+      "精选",
+      "有声小说",
+      "年代家庭",
+      "都市言情",
+      "历史评书",
+      "悬疑推理",
+      "相声小品"
+    ],
+    "novel": [
+      "精选",
+      "年代种田",
+      "都市言情",
+      "家庭伦理",
+      "历史穿越",
+      "悬疑推理",
+      "经典名著"
+    ]
+  },
+  "audioPicks": [],
+  "novelPicks": [],
+  "notes": "子女可随时在 audioPicks / novelPicks 中添加置顶推荐书目（含 name, author, coverUrl, intro, category, keyword），妈妈打开推荐页后将优先展示。"
+}

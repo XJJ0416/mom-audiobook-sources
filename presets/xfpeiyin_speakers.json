@@ -1,0 +1,2257 @@
+{
+  "engine": "xfpeiyin",
+  "displayName": "讯飞配音音色目录（参考元数据）",
+  "count": 225,
+  "speakers": [
+    {
+      "code": "haiyanglaoshi",
+      "name": "海洋老师",
+      "desc": "稳重磁性、教育培训",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "559766770",
+      "avatar": "haiyanglaoshi.png"
+    },
+    {
+      "code": "susulaoshi",
+      "name": "苏苏老师",
+      "desc": "成熟知性、教育培训",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "583515954",
+      "avatar": "susulaoshi.png"
+    },
+    {
+      "code": "xinya",
+      "name": "欣雅",
+      "desc": "成熟知性、新闻资讯",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "xinya.png"
+    },
+    {
+      "code": "langxiao",
+      "name": "朗霄",
+      "desc": "稳重磁性、资讯解读",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "langxiao.png"
+    },
+    {
+      "code": "yating",
+      "name": "雅昕",
+      "desc": "成熟知性、自然流畅",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "537425011",
+      "avatar": "yating.png"
+    },
+    {
+      "code": "mingleilaoshi",
+      "name": "明磊老师",
+      "desc": "稳重磁性、教育培训",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "568912398",
+      "avatar": "mingleilaoshi.png"
+    },
+    {
+      "code": "muzilaoshi",
+      "name": "木子老师",
+      "desc": "温柔甜美、教育培训",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "578912398",
+      "avatar": "muzilaoshi.png"
+    },
+    {
+      "code": "xiaohualaoshi",
+      "name": "晓华老师",
+      "desc": "成熟知性、教育培训",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "548912398",
+      "avatar": "xiaohualaoshi.png"
+    },
+    {
+      "code": "bazong",
+      "name": "霸总",
+      "desc": "稳重磁性、娱乐",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "587236650",
+      "avatar": "bazong.png"
+    },
+    {
+      "code": "lingyouyou",
+      "name": "聆佑佑",
+      "desc": "呆萌可爱、超拟人",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "lingyouyou.png"
+    },
+    {
+      "code": "英语-Grant",
+      "name": "英语-Grant",
+      "desc": "沉稳内敛、自然流畅、超拟人",
+      "gender": "male",
+      "locale": "en-US",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "Grant.png"
+    },
+    {
+      "code": "英语-Lila",
+      "name": "英语-Lila",
+      "desc": "热情开朗、自然流畅、超拟人",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "Lila.png"
+    },
+    {
+      "code": "xinyue",
+      "name": "欣悦",
+      "desc": "激情力度、自然流畅",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "xinyue.png"
+    },
+    {
+      "code": "feidiege",
+      "name": "飞碟哥",
+      "desc": "诙谐幽默、广告营销",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "feidiege.png"
+    },
+    {
+      "code": "lingfeihao",
+      "name": "聆飞皓",
+      "desc": "激情力度、广告营销",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "lingfeihao.png"
+    },
+    {
+      "code": "xiaojun",
+      "name": "小俊",
+      "desc": "激情力度、广告营销",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "xiaojun.png"
+    },
+    {
+      "code": "yihang",
+      "name": "一航",
+      "desc": "激情力度、影视解说",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "yihang.png"
+    },
+    {
+      "code": "linmeimei",
+      "name": "林妹妹",
+      "desc": "温柔甜美、影视动漫",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "597236650",
+      "avatar": "linmeimei.png"
+    },
+    {
+      "code": "taiyi",
+      "name": "太乙",
+      "desc": "诙谐幽默、影视动漫",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "582366501",
+      "avatar": "taiyi.png"
+    },
+    {
+      "code": "guzhuangjie",
+      "name": "古装姐",
+      "desc": "自然流畅、角色演绎",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "577236650",
+      "avatar": "guzhuangjie.png"
+    },
+    {
+      "code": "tianming",
+      "name": "天明",
+      "desc": "稳重磁性、诙谐幽默",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "tianming.png"
+    },
+    {
+      "code": "yege",
+      "name": "野哥",
+      "desc": "诙谐幽默、游戏解说",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "@style",
+      "avatar": "yege.png"
+    },
+    {
+      "code": "yuening",
+      "name": "悦宁",
+      "desc": "年轻时尚、饱满活泼",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "547425011",
+      "avatar": "yuening.png"
+    },
+    {
+      "code": "qiming",
+      "name": "启铭",
+      "desc": "激情力度、年轻时尚",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "527425011",
+      "avatar": "qiming.png"
+    },
+    {
+      "code": "lingxiaotang",
+      "name": "聆小糖",
+      "desc": "温柔甜美、语音助手",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "565854553",
+      "avatar": "lingxiaotang.png"
+    },
+    {
+      "code": "lingyuyan",
+      "name": "聆玉言",
+      "desc": "成熟知性、超拟人",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "lingyuyan.png"
+    },
+    {
+      "code": "guanshan",
+      "name": "关山",
+      "desc": "大气浑厚、情景解说",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "guanshan.png"
+    },
+    {
+      "code": "lingfeihong",
+      "name": "聆飞泓",
+      "desc": "大气浑厚 、情景解说",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "lingfeihong.png"
+    },
+    {
+      "code": "xiaoyaoshiren",
+      "name": "逍遥诗人",
+      "desc": "大气浑厚、有声阅读",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "523833367",
+      "avatar": "xiaoyaoshiren.png"
+    },
+    {
+      "code": "wumeijie",
+      "name": "妩媚姐",
+      "desc": "成熟知性、影视娱乐",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "561617550",
+      "avatar": "wumeijie.png"
+    },
+    {
+      "code": "sunhanhou",
+      "name": "孙憨厚",
+      "desc": "稳重磁性、憨厚大叔",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "526175508",
+      "avatar": "sunhanhou.png"
+    },
+    {
+      "code": "dongbeixiaobei",
+      "name": "东北小北",
+      "desc": "诙谐幽默、淳朴方言",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "dongbeixiaobei.png"
+    },
+    {
+      "code": "zhoulaohu",
+      "name": "周老狐",
+      "desc": "沉稳内敛、故事解说",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "522617550",
+      "avatar": "zhoulaohu.png"
+    },
+    {
+      "code": "liukangtai",
+      "name": "刘康泰",
+      "desc": "亲切温和、自然流畅",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "530763763",
+      "avatar": "liukangtai.png"
+    },
+    {
+      "code": "wangdama",
+      "name": "王大妈",
+      "desc": "亲切温和、广告营销",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "616175508",
+      "avatar": "wangdama.png"
+    },
+    {
+      "code": "liwanqiu",
+      "name": "李婉秋",
+      "desc": "慈祥温柔、亲切温和",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "581617550",
+      "avatar": "liwanqiu.png"
+    },
+    {
+      "code": "wangdaye",
+      "name": "王大爷",
+      "desc": "稳重磁性、广告营销",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "532002624",
+      "avatar": "wangdaye.png"
+    },
+    {
+      "code": "shufen",
+      "name": "淑芬",
+      "desc": "成熟知性、科普分享",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "@style",
+      "avatar": "shufen.png"
+    },
+    {
+      "code": "lingfeiyi",
+      "name": "聆飞逸",
+      "desc": "自然流畅、超拟人",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "lingfeiyi.png"
+    },
+    {
+      "code": "yaqin",
+      "name": "雅琴",
+      "desc": "成熟知性、新闻资讯",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "yaqin.png"
+    },
+    {
+      "code": "zhangputong",
+      "name": "张普通",
+      "desc": "自然流畅、视频解说",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "580617550",
+      "avatar": "zhangputong.png"
+    },
+    {
+      "code": "lingxiaoqi",
+      "name": "聆小琪",
+      "desc": "温柔甜美、超拟人",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "lingxiaoqi.png"
+    },
+    {
+      "code": "lingxiaoyue",
+      "name": "聆小玥",
+      "desc": "温柔甜美、亲切温和",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "lingxiaoyue.png"
+    },
+    {
+      "code": "lingxiaoxuan",
+      "name": "聆小璇",
+      "desc": "可爱甜美、超拟人",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "lingxiaoxuan.png"
+    },
+    {
+      "code": "youyou",
+      "name": "优优",
+      "desc": "调皮活泼、温柔甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "540644880",
+      "avatar": "youyou.png"
+    },
+    {
+      "code": "lingxiaoli",
+      "name": "聆小璃",
+      "desc": "温柔甜美、超拟人",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "524035492",
+      "avatar": "lingxiaoli.png"
+    },
+    {
+      "code": "wuxiaopi",
+      "name": "吴小痞",
+      "desc": "热情开郎、年轻时尚",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "590617550",
+      "avatar": "wuxiaopi.png"
+    },
+    {
+      "code": "tianjinzijin",
+      "name": "天津子津",
+      "desc": "饱满活泼、诙谐幽默",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "540354922",
+      "avatar": "tianjinzijin.png"
+    },
+    {
+      "code": "dongbeiziyang",
+      "name": "东北子阳",
+      "desc": "诙谐幽默、淳朴方言",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "583035492",
+      "avatar": "dongbeiziyang.png"
+    },
+    {
+      "code": "lingyuzhao",
+      "name": "聆玉昭",
+      "desc": "温柔甜美、超拟人",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "lingyuzhao.png"
+    },
+    {
+      "code": "mahuopo",
+      "name": "马活泼",
+      "desc": "阳光活泼、青春爽郎",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "661755088",
+      "avatar": "mahuopo.png"
+    },
+    {
+      "code": "lanwenrou",
+      "name": "兰温柔",
+      "desc": "亲切温和、温柔细腻",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "550617550",
+      "avatar": "lanwenrou.png"
+    },
+    {
+      "code": "ningning_16",
+      "name": "男童-宁宁",
+      "desc": "呆萌可爱",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130166",
+      "avatar": null
+    },
+    {
+      "code": "chuge",
+      "name": "男青年-楚哥",
+      "desc": "年轻时尚",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "523064535",
+      "avatar": null
+    },
+    {
+      "code": "lingfeihan",
+      "name": "男中年-聆飞瀚",
+      "desc": "大气浑厚",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130055",
+      "avatar": null
+    },
+    {
+      "code": "xiaofang",
+      "name": "女童-小芳",
+      "desc": "可爱甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130025",
+      "avatar": null
+    },
+    {
+      "code": "lingxiaolan",
+      "name": "女青年-聆小岚🦄",
+      "desc": "温柔甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130145",
+      "avatar": null
+    },
+    {
+      "code": "yuexiaoni",
+      "name": "女青年-悦小妮",
+      "desc": "可爱甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130147",
+      "avatar": null
+    },
+    {
+      "code": "lingxiaoshan",
+      "name": "女中年-聆小珊",
+      "desc": "亲切温和",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130110",
+      "avatar": null
+    },
+    {
+      "code": "lingxiaoyu",
+      "name": "女中年-聆小瑜",
+      "desc": "温柔甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130146",
+      "avatar": null
+    },
+    {
+      "code": "lingfeizhe",
+      "name": "聆飞哲",
+      "desc": "年轻时尚",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130057",
+      "avatar": "lingfeizhe.png"
+    },
+    {
+      "code": "lingxiaoyao",
+      "name": "聆小瑶",
+      "desc": "温柔甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130044",
+      "avatar": "lingxiaoyao.png"
+    },
+    {
+      "code": "lingfeichen",
+      "name": "聆飞晨",
+      "desc": "年轻时尚",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130056",
+      "avatar": "lingfeichen.png"
+    },
+    {
+      "code": "lingxiaoying",
+      "name": "聆小璎",
+      "desc": "温柔甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130048",
+      "avatar": "lingxiaoying.png"
+    },
+    {
+      "code": "lingfeiyuan",
+      "name": "聆飞远",
+      "desc": "饱满活泼",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130103",
+      "avatar": "lingfeiyuan.png"
+    },
+    {
+      "code": "lingxiaowan",
+      "name": "聆小琬",
+      "desc": "可爱甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130047",
+      "avatar": "lingxiaowan.png"
+    },
+    {
+      "code": "lingxiaolu",
+      "name": "聆小璐",
+      "desc": "温柔甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130049",
+      "avatar": "lingxiaolu.png"
+    },
+    {
+      "code": "mingze",
+      "name": "聆明泽",
+      "desc": "亲切温和",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130100",
+      "avatar": "mingze.png"
+    },
+    {
+      "code": "xinyao",
+      "name": "欣瑶",
+      "desc": "亲切温和、自然流畅",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "@style",
+      "avatar": "xinyao.png"
+    },
+    {
+      "code": "asen",
+      "name": "阿森",
+      "desc": "年轻时尚",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130035",
+      "avatar": "asen.png"
+    },
+    {
+      "code": "chaoge",
+      "name": "超哥",
+      "desc": "饱满活泼",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130020",
+      "avatar": "chaoge.png"
+    },
+    {
+      "code": "xiaolu",
+      "name": "小露",
+      "desc": "可爱甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "130009",
+      "avatar": "xiaolu.png"
+    },
+    {
+      "code": "haoyu",
+      "name": "皓宇",
+      "desc": "饱满活泼",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130002",
+      "avatar": "haoyu.png"
+    },
+    {
+      "code": "guhui",
+      "name": "顾辉",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130023",
+      "avatar": "guhui.png"
+    },
+    {
+      "code": "xiaojuan",
+      "name": "小娟",
+      "desc": "成熟知性",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130013",
+      "avatar": "xiaojuan.png"
+    },
+    {
+      "code": "nuonuo",
+      "name": "诺诺",
+      "desc": "亲切温和",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130113",
+      "avatar": "nuonuo.png"
+    },
+    {
+      "code": "jiaxin",
+      "name": "嘉欣",
+      "desc": "激情力度",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130018",
+      "avatar": "jiaxin.png"
+    },
+    {
+      "code": "xiaoguo",
+      "name": "小果",
+      "desc": "成熟知性",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130102",
+      "avatar": "xiaoguo.png"
+    },
+    {
+      "code": "xihan",
+      "name": "希涵",
+      "desc": "饱满活泼",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130004",
+      "avatar": "xihan.png"
+    },
+    {
+      "code": "shuige",
+      "name": "水哥",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130039",
+      "avatar": "shuige.png"
+    },
+    {
+      "code": "xiaoyuan",
+      "name": "小媛",
+      "desc": "亲切温和",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "60100",
+      "avatar": "xiaoyuan.png"
+    },
+    {
+      "code": "xiaowan",
+      "name": "小晚",
+      "desc": "轻声耳语",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20069",
+      "avatar": "xiaowan.png"
+    },
+    {
+      "code": "dasheng",
+      "name": "大圣",
+      "desc": "诙谐幽默",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130033",
+      "avatar": "dasheng.png"
+    },
+    {
+      "code": "yifei",
+      "name": "一菲",
+      "desc": "温柔甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130012",
+      "avatar": "yifei.png"
+    },
+    {
+      "code": "guange",
+      "name": "管哥",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130016",
+      "avatar": "guange.png"
+    },
+    {
+      "code": "xiaozhong",
+      "name": "小钟",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130011",
+      "avatar": "xiaozhong.png"
+    },
+    {
+      "code": "xiaopeng",
+      "name": "小鹏",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20082",
+      "avatar": "xiaopeng.png"
+    },
+    {
+      "code": "qianxue",
+      "name": "千雪",
+      "desc": "亲切温和",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130008",
+      "avatar": "qianxue.png"
+    },
+    {
+      "code": "xiaoying",
+      "name": "小英",
+      "desc": "成熟知性",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130021",
+      "avatar": "xiaoying.png"
+    },
+    {
+      "code": "yifeng",
+      "name": "一峰",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130022",
+      "avatar": "yifeng.png"
+    },
+    {
+      "code": "qige",
+      "name": "七哥",
+      "desc": "年轻时尚",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130007",
+      "avatar": "qige.png"
+    },
+    {
+      "code": "xiaoyan",
+      "name": "小燕",
+      "desc": "亲切温和",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130024",
+      "avatar": "xiaoyan.png"
+    },
+    {
+      "code": "xiaoya",
+      "name": "小雅",
+      "desc": "亲切温和",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20062",
+      "avatar": "xiaoya.png"
+    },
+    {
+      "code": "doudou",
+      "name": "豆豆",
+      "desc": "呆萌可爱",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130015",
+      "avatar": "doudou.png"
+    },
+    {
+      "code": "xuange",
+      "name": "宣哥",
+      "desc": "大气浑厚",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20067",
+      "avatar": "xuange.png"
+    },
+    {
+      "code": "chengdubaoer",
+      "name": "成都宝儿",
+      "desc": "方言",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130037",
+      "avatar": "chengdubaoer.png"
+    },
+    {
+      "code": "suzhousuxiaoxi",
+      "name": "苏州小曦",
+      "desc": "方言",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "130036",
+      "avatar": "suzhousuxiaoxi.png"
+    },
+    {
+      "code": "hefeiziqin",
+      "name": "合肥子沁",
+      "desc": "方言",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130034",
+      "avatar": "hefeiziqin.png"
+    },
+    {
+      "code": "shanghairuanling",
+      "name": "上海阮灵",
+      "desc": "方言",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130032",
+      "avatar": "shanghairuanling.png"
+    },
+    {
+      "code": "ningning",
+      "name": "宁宁",
+      "desc": "呆萌可爱",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "70002",
+      "avatar": "ningning.png"
+    },
+    {
+      "code": "xiaoyang",
+      "name": "小洋",
+      "desc": "大气浑厚",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "65010",
+      "avatar": "xiaoyang.png"
+    },
+    {
+      "code": "xiaoshi",
+      "name": "小师",
+      "desc": "温柔甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20055",
+      "avatar": "xiaoshi.png"
+    },
+    {
+      "code": "xiaoxuan",
+      "name": "小璇",
+      "desc": "温柔甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "60025",
+      "avatar": "xiaoxuan.png"
+    },
+    {
+      "code": "tiange",
+      "name": "天哥",
+      "desc": "大气浑厚",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20078",
+      "avatar": "tiange.png"
+    },
+    {
+      "code": "gangge",
+      "name": "刚哥",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20052",
+      "avatar": "gangge.png"
+    },
+    {
+      "code": "baihexianzi",
+      "name": "百合仙子",
+      "desc": "成熟知性",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "62060",
+      "avatar": "baihexianzi.png"
+    },
+    {
+      "code": "huishu",
+      "name": "辉叔",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "65250",
+      "avatar": "huishu.png"
+    },
+    {
+      "code": "nannan",
+      "name": "楠楠",
+      "desc": "呆萌可爱",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "60130",
+      "avatar": "nannan.png"
+    },
+    {
+      "code": "laoma",
+      "name": "老马",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "60150",
+      "avatar": "laoma.png"
+    },
+    {
+      "code": "xiaohua",
+      "name": "小华",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "62010",
+      "avatar": "xiaohua.png"
+    },
+    {
+      "code": "xiaoyu",
+      "name": "小宇",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "15675",
+      "avatar": "xiaoyu.png"
+    },
+    {
+      "code": "yaoyao",
+      "name": "瑶瑶",
+      "desc": "温柔甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "65360",
+      "avatar": "yaoyao.png"
+    },
+    {
+      "code": "xiaofeng",
+      "name": "小峰",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "60030",
+      "avatar": "xiaofeng.png"
+    },
+    {
+      "code": "lingjiejie",
+      "name": "玲姐姐",
+      "desc": "温柔甜美、模仿",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "60140",
+      "avatar": "lingjiejie.png"
+    },
+    {
+      "code": "weixiangzhu",
+      "name": "韦香主",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "62070",
+      "avatar": "weixiangzhu.png"
+    },
+    {
+      "code": "chengcheng",
+      "name": "程程",
+      "desc": "激情力度",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "65080",
+      "avatar": "chengcheng.png"
+    },
+    {
+      "code": "xiaonan",
+      "name": "小南",
+      "desc": "亲切温和",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "65340",
+      "avatar": "xiaonan.png"
+    },
+    {
+      "code": "xiaotaowan",
+      "name": "小桃丸",
+      "desc": "可爱甜美、模仿",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "60120",
+      "avatar": "xiaotaowan.png"
+    },
+    {
+      "code": "mengxiaoxin",
+      "name": "萌小新",
+      "desc": "呆萌可爱、模仿",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "60170",
+      "avatar": "mengxiaoxin.png"
+    },
+    {
+      "code": "xiaoguang",
+      "name": "小光",
+      "desc": "年轻时尚",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "65110",
+      "avatar": "xiaoguang.png"
+    },
+    {
+      "code": "xiaoxue",
+      "name": "小薛",
+      "desc": "饱满活泼",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "65320",
+      "avatar": "xiaoxue.png"
+    },
+    {
+      "code": "baoge",
+      "name": "宝哥",
+      "desc": "诙谐幽默、模仿",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "65230",
+      "avatar": "baoge.png"
+    },
+    {
+      "code": "Catherine",
+      "name": "Catherine",
+      "desc": "成熟知性",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "69020",
+      "avatar": "Catherine.png"
+    },
+    {
+      "code": "Lindsay",
+      "name": "Lindsay",
+      "desc": "温柔甜美",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "20066",
+      "avatar": "Lindsay.png"
+    },
+    {
+      "code": "Steve",
+      "name": "Steve",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "69030",
+      "avatar": "Steve.png"
+    },
+    {
+      "code": "John",
+      "name": "John",
+      "desc": "大气浑厚",
+      "gender": "male",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "69010",
+      "avatar": "John.png"
+    },
+    {
+      "code": "neimengxiaobao",
+      "name": "内蒙小包",
+      "desc": "方言",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20077",
+      "avatar": "neimengxiaobao.png"
+    },
+    {
+      "code": "hefeixiaofei",
+      "name": "合肥小肥",
+      "desc": "方言",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20076",
+      "avatar": "hefeixiaofei.png"
+    },
+    {
+      "code": "yueyuxiaoyue",
+      "name": "粤语小月",
+      "desc": "方言",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "60027",
+      "avatar": "yueyuxiaoyue.png"
+    },
+    {
+      "code": "hubeixiaowang",
+      "name": "湖北小王",
+      "desc": "方言",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20075",
+      "avatar": "hubeixiaowang.png"
+    },
+    {
+      "code": "shandongxiaodong",
+      "name": "山东小东",
+      "desc": "方言",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20074",
+      "avatar": "shandongxiaodong.png"
+    },
+    {
+      "code": "dongbeixiaoqian",
+      "name": "东北晓倩",
+      "desc": "方言",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "68040",
+      "avatar": "dongbeixiaoqian.png"
+    },
+    {
+      "code": "hunanxiaoqiang",
+      "name": "湖南小强",
+      "desc": "方言",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "68010",
+      "avatar": "hunanxiaoqiang.png"
+    },
+    {
+      "code": "henanxiaokun",
+      "name": "河南小坤",
+      "desc": "方言",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "68030",
+      "avatar": "henanxiaokun.png"
+    },
+    {
+      "code": "sichuanxiaorong",
+      "name": "四川小蓉",
+      "desc": "方言",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "68060",
+      "avatar": "sichuanxiaorong.png"
+    },
+    {
+      "code": "shanxixiaoying",
+      "name": "陕西小莹",
+      "desc": "方言",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "68080",
+      "avatar": "shanxixiaoying.png"
+    },
+    {
+      "code": "taiwanyuer",
+      "name": "台湾玉儿",
+      "desc": "方言",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "68120",
+      "avatar": "taiwanyuer.png"
+    },
+    {
+      "code": "guangdongxiaomei",
+      "name": "广东小梅",
+      "desc": "方言",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "10003",
+      "avatar": "guangdongxiaomei.png"
+    },
+    {
+      "code": "lingxiaoyun",
+      "name": "聆小芸",
+      "desc": "成熟知性",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130178",
+      "avatar": "lingxiaoyun.png"
+    },
+    {
+      "code": "lingxiaozhen",
+      "name": "聆小瑧",
+      "desc": "温柔甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130124",
+      "avatar": "lingxiaozhen.png"
+    },
+    {
+      "code": "lingbosong",
+      "name": "聆伯松",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130142",
+      "avatar": "lingbosong.png"
+    },
+    {
+      "code": "lingwanwan",
+      "name": "聆万万",
+      "desc": "可爱男童",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130168",
+      "avatar": "lingwanwan.png"
+    },
+    {
+      "code": "jingyi",
+      "name": "静怡",
+      "desc": "可爱甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130192",
+      "avatar": "jingyi.png"
+    },
+    {
+      "code": "siting",
+      "name": "思婷",
+      "desc": "温柔甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "633870173",
+      "avatar": "siting.png"
+    },
+    {
+      "code": "ziru",
+      "name": "子茹",
+      "desc": "解说女声",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "626175508",
+      "avatar": "ziru.png"
+    },
+    {
+      "code": "ziyou",
+      "name": "子悠",
+      "desc": "温柔甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "130139",
+      "avatar": "ziyou.png"
+    },
+    {
+      "code": "xiuying",
+      "name": "秀英",
+      "desc": "成熟知性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "520753808",
+      "avatar": "xiuying.png"
+    },
+    {
+      "code": "guihuashen",
+      "name": "桂花婶",
+      "desc": "成熟女声",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "130148",
+      "avatar": "xiuying.png"
+    },
+    {
+      "code": "xiaohan",
+      "name": "晓晗",
+      "desc": "温柔甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "130140",
+      "avatar": "xiaohan.png"
+    },
+    {
+      "code": "yuxiaomei",
+      "name": "娱小妹",
+      "desc": "可爱活泼",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "130149",
+      "avatar": "yuxiaomei.png"
+    },
+    {
+      "code": "zichao",
+      "name": "子超",
+      "desc": "年轻时尚",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "531617550",
+      "avatar": "zichao.png"
+    },
+    {
+      "code": "zixuan",
+      "name": "子轩",
+      "desc": "年轻时尚",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "561470586",
+      "avatar": "zixuan.png"
+    },
+    {
+      "code": "xuange_16",
+      "name": "宣哥",
+      "desc": "大气浑厚",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20067",
+      "avatar": "xuange.png"
+    },
+    {
+      "code": "xiaoyang_16",
+      "name": "小洋",
+      "desc": "大气浑厚",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "65010",
+      "avatar": "xiaoyang.png"
+    },
+    {
+      "code": "duange",
+      "name": "段哥",
+      "desc": "饱满活泼",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "130141",
+      "avatar": "duange.png"
+    },
+    {
+      "code": "henanlaoqiu",
+      "name": "河南老丘",
+      "desc": "方言",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "534206576",
+      "avatar": "henanlaoqiu.png"
+    },
+    {
+      "code": "ziwen",
+      "name": "子雯",
+      "desc": "台湾女声",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130191",
+      "avatar": "ziwen.png"
+    },
+    {
+      "code": "tianming_16",
+      "name": "天明",
+      "desc": "亲切温和",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "@style",
+      "avatar": "tianming.png"
+    },
+    {
+      "code": "xiaoxuan_16",
+      "name": "小璇",
+      "desc": "温柔甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "60025",
+      "avatar": "xiaoxuan.png"
+    },
+    {
+      "code": "xiaopeng_16",
+      "name": "小鹏",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20082",
+      "avatar": "xiaopeng.png"
+    },
+    {
+      "code": "xiaolu_16",
+      "name": "小露",
+      "desc": "可爱甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "@style",
+      "avatar": "xiaolu.png"
+    },
+    {
+      "code": "chaoge_16",
+      "name": "超哥",
+      "desc": "自然流畅",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20051",
+      "avatar": "chaoge.png"
+    },
+    {
+      "code": "yege_16",
+      "name": "野哥",
+      "desc": "诙谐幽默",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "65270",
+      "avatar": "yege.png"
+    },
+    {
+      "code": "xiaojun_16",
+      "name": "小俊",
+      "desc": "激情力度",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "65070",
+      "avatar": "xiaojun.png"
+    },
+    {
+      "code": "xiaoguo_16",
+      "name": "小果",
+      "desc": "成熟知性",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20065",
+      "avatar": "xiaoguo.png"
+    },
+    {
+      "code": "shuige_16",
+      "name": "水哥",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20071",
+      "avatar": "shuige.png"
+    },
+    {
+      "code": "xiaoyuan_16",
+      "name": "小媛",
+      "desc": "亲切温和",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "60100",
+      "avatar": "xiaoyuan.png"
+    },
+    {
+      "code": "xiaojuan_16",
+      "name": "小娟",
+      "desc": "成熟知性",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "60026",
+      "avatar": "xiaojuan.png"
+    },
+    {
+      "code": "feidiege_16",
+      "name": "飞碟哥",
+      "desc": "诙谐幽默",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20061",
+      "avatar": "feidiege.png"
+    },
+    {
+      "code": "xiaowan_16",
+      "name": "小晚",
+      "desc": "诙谐幽默",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20069",
+      "avatar": "xiaowan.png"
+    },
+    {
+      "code": "yifei_16",
+      "name": "一菲",
+      "desc": "温柔甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20073",
+      "avatar": "yifei.png"
+    },
+    {
+      "code": "guange_16",
+      "name": "管哥",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20081",
+      "avatar": "guange.png"
+    },
+    {
+      "code": "qianxue_16",
+      "name": "千雪",
+      "desc": "亲切温和",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20068",
+      "avatar": "qianxue.png"
+    },
+    {
+      "code": "xiaoying_16",
+      "name": "小英",
+      "desc": "成熟知性",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "65040",
+      "avatar": "xiaoying.png"
+    },
+    {
+      "code": "yifeng_16",
+      "name": "一峰",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20072",
+      "avatar": "yifeng.png"
+    },
+    {
+      "code": "xiaofang_16",
+      "name": "小芳",
+      "desc": "呆萌可爱",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "62020",
+      "avatar": "xiaofang.png"
+    },
+    {
+      "code": "qige_16",
+      "name": "七哥",
+      "desc": "自然流畅",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20053",
+      "avatar": "qige.png"
+    },
+    {
+      "code": "xiaoyan_16",
+      "name": "晓燕",
+      "desc": "亲切温和",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "60020",
+      "avatar": "xiaoyan.png"
+    },
+    {
+      "code": "xiaoya_16",
+      "name": "小雅",
+      "desc": "亲切温和",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20062",
+      "avatar": "xiaoya.png"
+    },
+    {
+      "code": "suzhousuxiaoxi_16",
+      "name": "苏州小曦",
+      "desc": "方言",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "130036",
+      "avatar": "suzhousuxiaoxi.png"
+    },
+    {
+      "code": "xiaoshi_16",
+      "name": "小师",
+      "desc": "温柔甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20055",
+      "avatar": "xiaoshi.png"
+    },
+    {
+      "code": "Linda_16",
+      "name": "Linda",
+      "desc": "亲切温和、英语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "20066",
+      "avatar": "Linda.png"
+    },
+    {
+      "code": "yujielingxiaoyun",
+      "name": "聆小芸",
+      "desc": "年轻时尚",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130178",
+      "avatar": "yujielingxiaoyun.png"
+    },
+    {
+      "code": "xiaotian",
+      "name": "小恬",
+      "desc": "温柔甜美",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "541617550",
+      "avatar": "xiaotian.png"
+    },
+    {
+      "code": "asen_16",
+      "name": "阿森",
+      "desc": "年轻时尚",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "130182",
+      "avatar": "asen.png"
+    },
+    {
+      "code": "mingyu",
+      "name": "明宇",
+      "desc": "激情力度",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130213",
+      "avatar": "mingyu.png"
+    },
+    {
+      "code": "xiaowen",
+      "name": "萧文",
+      "desc": "年轻时尚",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130193",
+      "avatar": "xiaowen.png"
+    },
+    {
+      "code": "haoshu",
+      "name": "豪叔",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "521617550",
+      "avatar": "haoshu.png"
+    },
+    {
+      "code": "ziyun",
+      "name": "子韫",
+      "desc": "亲切温和、粤语",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130194",
+      "avatar": "ziyun.png"
+    },
+    {
+      "code": "xiaoxue_16",
+      "name": "小薛",
+      "desc": "年轻时尚",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "65320",
+      "avatar": "xiaoxue.png"
+    },
+    {
+      "code": "gangge_16",
+      "name": "刚哥",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "20052",
+      "avatar": "gangge.png"
+    },
+    {
+      "code": "xiaotaowan_16",
+      "name": "小桃丸",
+      "desc": "呆萌可爱",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "60120",
+      "avatar": "xiaotaowan.png"
+    },
+    {
+      "code": "weixiangzhu_16",
+      "name": "韦香主",
+      "desc": "稳重磁性",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "62070",
+      "avatar": "weixiangzhu.png"
+    },
+    {
+      "code": "jieshuoziru",
+      "name": "解说子茹",
+      "desc": "亲切温和",
+      "gender": "female",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "626175508",
+      "avatar": "jieshuoziru.png"
+    },
+    {
+      "code": "waiguorenjiangzhongwen",
+      "name": "歪果仁",
+      "desc": "诙谐幽默",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130183",
+      "avatar": "waiguorenjiangzhongwen.png"
+    },
+    {
+      "code": "mengxiaoxin_16",
+      "name": "萌小新",
+      "desc": "呆萌可爱",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 16000,
+      "param": "60170",
+      "avatar": "mengxiaoxin.png"
+    },
+    {
+      "code": "waiguoren",
+      "name": "歪果仁讲中文",
+      "desc": "诙谐幽默",
+      "gender": "male",
+      "locale": "zh-CN",
+      "sampleRate": 24000,
+      "param": "130183",
+      "avatar": "waiguoren.png"
+    },
+    {
+      "code": "Ashleigh",
+      "name": "Ashleigh",
+      "desc": "英语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 24000,
+      "param": "534508087",
+      "avatar": "Alice.png"
+    },
+    {
+      "code": "Amanda",
+      "name": "Amanda",
+      "desc": "英语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 24000,
+      "param": "544508087",
+      "avatar": "Amanda.png"
+    },
+    {
+      "code": "Laura",
+      "name": "Laura",
+      "desc": "英语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 24000,
+      "param": "564508087",
+      "avatar": "Laura.png"
+    },
+    {
+      "code": "Linda",
+      "name": "Linda",
+      "desc": "亲切温和、英语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 24000,
+      "param": "574508087",
+      "avatar": "Linda.png"
+    },
+    {
+      "code": "Luna",
+      "name": "Luna",
+      "desc": "亲切温和、英语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 24000,
+      "param": "577473290",
+      "avatar": "Luna.png"
+    },
+    {
+      "code": "Ryan",
+      "name": "Ryan",
+      "desc": "亲切温和、英语",
+      "gender": "male",
+      "locale": "en-US",
+      "sampleRate": 24000,
+      "param": "560280366",
+      "avatar": "Ryan.png"
+    },
+    {
+      "code": "Alice",
+      "name": "Alice",
+      "desc": "亲切温和、英语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 24000,
+      "param": "534508087",
+      "avatar": "Alice.png"
+    },
+    {
+      "code": "Gavin",
+      "name": "Gavin",
+      "desc": "稳重磁性、英语",
+      "gender": "male",
+      "locale": "en-US",
+      "sampleRate": 24000,
+      "param": "521280366",
+      "avatar": "Gavin.png"
+    },
+    {
+      "code": "Lucy",
+      "name": "Lucy",
+      "desc": "成熟知性、英语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 24000,
+      "param": "602803663",
+      "avatar": "Lucy.png"
+    },
+    {
+      "code": "Lisa",
+      "name": "Lisa",
+      "desc": "法语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "528039623",
+      "avatar": "Lisa.png"
+    },
+    {
+      "code": "Christiane",
+      "name": "Christiane",
+      "desc": "德语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "680396237",
+      "avatar": "Luna.png"
+    },
+    {
+      "code": "Aurora",
+      "name": "Aurora",
+      "desc": "西班牙语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "580396237",
+      "avatar": "Aurora.png"
+    },
+    {
+      "code": "Zhongcun",
+      "name": "Zhongcun",
+      "desc": "日语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "538984610",
+      "avatar": "Zhongcun.png"
+    },
+    {
+      "code": "Miya",
+      "name": "Miya",
+      "desc": "韩语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "616554542",
+      "avatar": "Miya.png"
+    },
+    {
+      "code": "Lydia",
+      "name": "Lydia",
+      "desc": "亲切温和、英语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 24000,
+      "param": "591915994",
+      "avatar": "Lydia.png"
+    },
+    {
+      "code": "Lara",
+      "name": "Lara",
+      "desc": "亲切温和、英语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 24000,
+      "param": "581915994",
+      "avatar": "Lara.png"
+    },
+    {
+      "code": "Yangjin",
+      "name": "Yangjin",
+      "desc": "亲切温和、藏语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "14009",
+      "avatar": "Yangjin.png"
+    },
+    {
+      "code": "Malgorzata",
+      "name": "Malgorzata",
+      "desc": "亲切温和、波兰语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "14008",
+      "avatar": "Malgorzata.png"
+    },
+    {
+      "code": "Thuhien",
+      "name": "Thuhien",
+      "desc": "亲切温和、越南语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "14007",
+      "avatar": "Thuhien.png"
+    },
+    {
+      "code": "Dilare",
+      "name": "Dilare",
+      "desc": "亲切温和、维吾尔语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "14003",
+      "avatar": "Dilare.png"
+    },
+    {
+      "code": "Grace",
+      "name": "Grace",
+      "desc": "成熟知性、菲律宾语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "14005",
+      "avatar": "Grace.png"
+    },
+    {
+      "code": "Rania",
+      "name": "Rania",
+      "desc": "成熟知性、阿拉伯语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "14004",
+      "avatar": "Rania.png"
+    },
+    {
+      "code": "Pedro",
+      "name": "Pedro",
+      "desc": "稳重磁性、葡萄牙语",
+      "gender": "male",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "14006",
+      "avatar": "Pedro.png"
+    },
+    {
+      "code": "Anna",
+      "name": "Anna",
+      "desc": "亲切温和、意大利语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "14002",
+      "avatar": "Anna.png"
+    },
+    {
+      "code": "Kris",
+      "name": "Kris",
+      "desc": "亲切温和、印尼语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "14001",
+      "avatar": "Kris.png"
+    },
+    {
+      "code": "Hashim",
+      "name": "Hashim",
+      "desc": "亲切温和、马来语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "548039623",
+      "avatar": "Hashim.png"
+    },
+    {
+      "code": "Keshu",
+      "name": "Keshu",
+      "desc": "亲切温和、俄语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "521655454",
+      "avatar": "Keshu.png"
+    },
+    {
+      "code": "Suparut",
+      "name": "Suparut",
+      "desc": "亲切温和、泰语",
+      "gender": "female",
+      "locale": "en-US",
+      "sampleRate": 16000,
+      "param": "538039623",
+      "avatar": "Suparut.png"
+    }
+  ]
+}
